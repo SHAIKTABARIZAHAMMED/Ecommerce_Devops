@@ -1,3 +1,5 @@
-ECOMMERCE frontend react backend express
-backend psql
+ECOMMERCE 
+frontend :react
+backend :express
+backend :psql
 
