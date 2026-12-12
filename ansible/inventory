@@ -4,6 +4,3 @@
 [ecommerce:vars]
 ansible_user=ec2-user
 ansible_ssh_private_key_file=/home/nothing/Shaik_key_pair.pem
-
-
-This is for beta test purpose
